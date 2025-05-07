@@ -2,6 +2,10 @@ https://drive.google.com/file/d/12QbnS9Wq3YnpcL3VnowE8smJ9WJtkKAQ/view?usp=drive
 https://github.com/qtkite/defender-control/releases/download/v1.5/disable-defender.exe
 --
 https://msguides.com/windows-server
-slmgr /ipkCB7KF-BWN84-R7R2Y-793K2-8XDDG
+slmgr /ipk CB7KF-BWN84-R7R2Y-793K2-8XDDG
 slmgr /skms kms8.msguides.com
 slmgr /ato
+--
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v SecurityLayer /t REG_DWORD /d 0 /f
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v UserAuthentication /t REG_DWORD /d 0 /f
+reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v fAllowSecProtocolNegotiation /t REG_DWORD /d 0 /f 
