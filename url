@@ -5,6 +5,7 @@ https://msguides.com/windows-server
 slmgr /ipk CB7KF-BWN84-R7R2Y-793K2-8XDDG
 slmgr /skms kms8.msguides.com
 slmgr /ato
+slmgr /dlv
 --
 reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v SecurityLayer /t REG_DWORD /d 0 /f
 reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v UserAuthentication /t REG_DWORD /d 0 /f
