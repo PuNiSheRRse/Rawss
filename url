@@ -4,3 +4,4 @@ https://github.com/qtkite/defender-control/releases/download/v1.5/disable-defend
 https://msguides.com/windows-server
 slmgr /ipkCB7KF-BWN84-R7R2Y-793K2-8XDDG
 slmgr /skms kms8.msguides.com
+slmgr /ato
